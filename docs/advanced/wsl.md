@@ -64,7 +64,7 @@ When you open VS Code's integrated terminal now, it opens a Linux `bash` prompt 
 
 WSL has its own separate software environment from Windows. Inside your Ubuntu terminal, install Linux versions of tools you use there (such as `git`, `python3`, and `uv` via `curl -LsSf https://astral.sh/uv/install.sh | sh`), and keep your Git identity configured inside WSL as well.
 
-## Practical Example: Running This Starter Kit in WSL
+## Practical Example: Opening This Starter Kit in WSL
 
 1. **Terminal (Ubuntu):** Clone the starter kit into your Linux home folder:
    ```bash
@@ -72,10 +72,10 @@ WSL has its own separate software environment from Windows. Inside your Ubuntu t
    git clone <repository-url>
    cd vibe-coding-starter-kit
    ```
-2. **Terminal (Ubuntu):** Run the example and tests using Linux Python:
+2. **Terminal (Ubuntu):** Confirm Linux Git and Python are ready:
    ```bash
-   python3 examples/python/inspect_csv.py --help
-   python3 -m unittest discover -s tests
+   git status
+   python3 --version
    ```
 3. **Terminal (Ubuntu):** Open the project in VS Code with `code .` and verify the bottom-left badge says **WSL: Ubuntu**.
 

@@ -32,7 +32,7 @@ Inside your project folder, you can ask your coding agent to run these commands 
    ```
 3. **Agent-assisted (Terminal):** Stage the file you want to include in your snapshot:
    ```bash
-   git add examples/python/inspect_csv.py
+   git add inspect_csv.py
    ```
 4. **Agent-assisted (Terminal):** Record the commit with a plain-English message:
    ```bash
@@ -57,16 +57,16 @@ After that first push, uploading future commits takes one command: `git push`.
 
 ## Practical Example: Using a Branch for an Agent Experiment
 
-Suppose you want your coding agent to add a new flag to `examples/python/inspect_csv.py` without touching your working `main` branch:
+Suppose you want your coding agent to add a new flag to a script (`inspect_csv.py`) in your project without touching your working `main` branch:
 
 1. **Agent-assisted (Terminal):** Ask the agent to create a new branch:
    ```bash
    git checkout -b add-delimiter-option
    ```
-2. **Agent-assisted:** Have the agent implement the change, update `tests/test_inspect_csv.py`, and run `python3 -m unittest discover -s tests`.
+2. **Agent-assisted:** Have the agent implement the change, update the unit tests, and run `python3 -m unittest`.
 3. **Manual + Agent-assisted:** Review `git diff`, then approve committing and pushing the branch:
    ```bash
-   git add examples/python/inspect_csv.py tests/test_inspect_csv.py
+   git add inspect_csv.py test_inspect_csv.py
    git commit -m "Add custom delimiter option to CSV inspector"
    git push -u origin add-delimiter-option
    ```

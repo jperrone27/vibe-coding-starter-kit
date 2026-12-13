@@ -24,7 +24,7 @@ uv run python your_script.py
 
 ## 3. Automated Tests
 
-**What it is:** Small scripts that automatically run your code against known inputs and check that the outputs and error messages match expectations (just like `tests/test_inspect_csv.py`).  
+**What it is:** Small scripts that automatically run your code against known inputs and check that the outputs and error messages match expectations (such as a `test_*.py` file run with `python3 -m unittest`).  
 **When it becomes useful:** Whenever a script grows past a one-off experiment. Automated tests are especially powerful with AI coding agents because the agent can run the test suite immediately after an edit to catch regressions.
 
 As your Python tests grow, you can stay with built-in `unittest` or adopt `pytest` inside a virtual environment.

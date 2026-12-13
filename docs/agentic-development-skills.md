@@ -7,7 +7,7 @@ Working well with a coding agent is less about memorizing magic phrases and more
 ## Nine Core Habits
 
 1. **Describe a concrete goal:** State the exact outcome you want in one or two sentences instead of saying "make this better."
-2. **Provide useful context:** Name the specific files or folders involved (for example, `examples/python/inspect_csv.py` and `tests/test_inspect_csv.py`) so the agent does not guess.
+2. **Provide useful context:** Name the specific files or folders involved (for example, `inspect_csv.py` and `tests/test_inspect_csv.py` in your project) so the agent does not guess.
 3. **Define acceptance criteria:** **Acceptance criteria** are the concrete checks that prove the task is finished (for example, "the script prints the file size in bytes and all unit tests pass").
 4. **Ask for a plan on larger tasks:** Before the agent edits multiple files, ask it to outline its steps and list which files it will touch. Reviewing a five-line plan saves minutes of cleanup later.
 5. **Build in small steps:** Ask for one focused change at a time. Small edits are easier to read, test, and undo if something goes wrong.
@@ -25,39 +25,39 @@ You will see two common ways projects give an agent standing guidance:
 
 ## Practical Prompts You Can Reuse
 
-Ready-to-copy templates live in the `prompts/` folder ([plan](../prompts/plan-a-project.md), [build](../prompts/build-a-small-change.md), [debug](../prompts/debug-a-problem.md)). Here are four quick examples:
+Starter project ideas live in [`example-prompts/`](../example-prompts/). Below are four quick prompt patterns you can adapt for any script or app:
 
 ### Planning
 ```text
-Goal: Add an option to examples/python/inspect_csv.py to report the number of blank rows.
+Goal: Add an option to inspect_csv.py to report the number of blank rows.
 Constraints: Do not edit any files yet. Use only Python's standard library.
 Please share a short step-by-step plan and list the files you will change.
 ```
 
 ### Building
 ```text
-Goal: Add a --delimiter option to examples/python/inspect_csv.py (default: ",").
-Relevant files: examples/python/inspect_csv.py, tests/test_inspect_csv.py.
-Acceptance criteria: Default behavior stays identical, --delimiter ";" works on semicolon CSVs, and python3 -m unittest discover -s tests passes.
+Goal: Add a --delimiter option to inspect_csv.py (default: ",").
+Relevant files: inspect_csv.py, tests/test_inspect_csv.py.
+Acceptance criteria: Default behavior stays identical, --delimiter ";" works on semicolon CSVs, and python3 -m unittest passes.
 ```
 
 ### Debugging
 ```text
-Command I ran: python3 examples/python/inspect_csv.py datasets/sales.csv
+Command I ran: python3 inspect_csv.py datasets/sales.csv
 Error: Error: Could not decode 'datasets/sales.csv' using utf-8-sig.
 Explain the cause in plain English before editing any files, and suggest the simplest safe fix.
 ```
 
 ### Reviewing
 ```text
-Review my current Git diff in examples/python/inspect_csv.py.
+Review my current Git diff in inspect_csv.py.
 Check for edge cases, unclear error messages, or unnecessary complexity. Do not edit files yet—just list findings.
 ```
 
 ## Practical Example: Turning a Vague Request into a Great Prompt
 
 - **Vague:** "Fix the CSV script so it's nicer."
-- **Clear:** "Update `examples/python/inspect_csv.py` so it also prints the file size in kilobytes. Keep using only the standard library, do not print any CSV cell values, update `tests/test_inspect_csv.py`, and run the tests."
+- **Clear:** "Update `inspect_csv.py` so it also prints the file size in kilobytes. Keep using only the standard library, do not print any CSV cell values, update the unit tests, and run them."
 
 The second prompt gives a clear target, firm boundaries, and an objective way to check the result.
 

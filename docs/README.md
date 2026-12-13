@@ -14,7 +14,7 @@ Point your coding agent at these guides and approve each command as it runs:
 
 - [macOS Setup Guide](setup-macos.md) — Reference commands and verification checks for installing core tools on macOS.
 - [Windows Setup Guide](setup-windows.md) — Reference commands and verification checks for installing core tools on Windows.
-- [First Project Walkthrough](first-project.md) — Run the Python CSV inspector, ask your agent for a small improvement, check tests, and commit with Git.
+- [First Project Walkthrough](first-project.md) — Plan, build, test, and commit your first small project with your coding agent.
 - [Troubleshooting](troubleshooting.md) — Symptom-based fixes your agent (or you) can use when commands or paths fail.
 
 ## Core Concepts and Daily Habits
@@ -35,4 +35,4 @@ Point your coding agent at these guides and approve each command as it runs:
 ## Supporting Resources
 
 - [Datasets Folder Guide](../datasets/README.md) — Where to place your own CSV or JSON files.
-- Prompt templates for [planning](../prompts/plan-a-project.md), [building](../prompts/build-a-small-change.md), and [debugging](../prompts/debug-a-problem.md).
+- [Example Prompts](../example-prompts/) — Starter project prompts you can hand directly to your coding agent (such as a resume website or data plotter).

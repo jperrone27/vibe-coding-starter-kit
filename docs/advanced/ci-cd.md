@@ -2,7 +2,7 @@
 
 **Purpose:** Learn the difference between automated checks (CI) and deployment (CD), and see a minimal, least-privilege GitHub Actions workflow that runs your tests automatically.
 
-Once you have automated tests like `tests/test_inspect_csv.py`, it is easy to forget to run them before every push. CI runs them for you on a clean cloud computer every time you update your repository.
+Once a project has automated tests (for example, Python `unittest` tests), it is easy to forget to run them before every push. CI runs them for you on a clean cloud computer every time you update your repository.
 
 ## CI vs. CD in Plain English
 
@@ -51,9 +51,6 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Verify CSV inspector help command
-        run: python examples/python/inspect_csv.py --help
-
       - name: Run unit tests
         run: python -m unittest discover -s tests
 ```
@@ -61,15 +58,15 @@ jobs:
 Notice what this workflow does—and what it avoids:
 - It runs automatically on pushes to `main` and on every pull request.
 - It uses **zero secrets or API keys**.
-- It installs **zero extra packages** because the starter kit examples use Python's standard library.
-- It checks both the `--help` CLI output and every test in `tests/test_inspect_csv.py`.
+- It keeps permissions read-only (`contents: read`) so the runner can check out code and run tests without write access to your repository.
+- It discovers and runs every Python `unittest` test file inside your project's `tests/` folder.
 
 ## Practical Example: Seeing CI Catch a Mistake
 
-Imagine you ask your coding agent to tweak an error message in `examples/python/inspect_csv.py` on a new branch, push the branch, and open a pull request on GitHub:
+Imagine you ask your coding agent to tweak an error message in a Python script on a new branch, push the branch, and open a pull request on GitHub:
 
 1. GitHub starts a fresh Ubuntu runner and runs `.github/workflows/ci.yml`.
-2. If the updated error message breaks an assertion in `tests/test_inspect_csv.py`, GitHub displays a red **X** on the pull request with the exact failing test log.
+2. If the updated error message breaks an assertion in one of your unit tests, GitHub displays a red **X** on the pull request with the exact failing test log.
 3. You fix the test or script locally, rerun `python3 -m unittest discover -s tests`, and push another commit.
 4. CI turns green with a checkmark, giving you confidence to merge the pull request into `main`.
 

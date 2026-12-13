@@ -34,19 +34,19 @@ docker --version
 
 Expected output: `Docker version 2x.x.x, build ...`.
 
-## Practical Example: Running This Starter Kit's Tests in a Container
+## Practical Example: Running a Project's Tests in a Container
 
-Suppose you want to verify `examples/python/inspect_csv.py` on a clean Linux Python environment without changing anything installed on your laptop. You do not even need to write a `Dockerfile` to try this!
+Suppose you built a Python project and want to run its unit tests on a clean Linux Python environment without changing anything installed on your laptop. You do not even need to write a `Dockerfile` to try this!
 
 1. **Manual:** Make sure **Docker Desktop** is running.
-2. **Terminal (from the `vibe-coding-starter-kit` root folder):** Mount your current folder into an official Python image as a read-only **volume** and run the unit tests:
+2. **Terminal (from your Python project's root folder):** Mount your current folder into an official Python image as a read-only **volume** and run Python's test runner:
    - **macOS / Linux / WSL:**
      ```bash
-     docker run --rm -v "$(pwd):/app:ro" -w /app python:3.13-slim python -m unittest discover -s tests
+     docker run --rm -v "$(pwd):/app:ro" -w /app python:3.13-slim python -m unittest
      ```
    - **Windows PowerShell:**
      ```powershell
-     docker run --rm -v "${PWD}:/app:ro" -w /app python:3.13-slim python -m unittest discover -s tests
+     docker run --rm -v "${PWD}:/app:ro" -w /app python:3.13-slim python -m unittest
      ```
 
 What each piece means:

@@ -59,7 +59,7 @@ Keep configuration minimal at first. Leave default **permission prompts** turned
 Once signed in inside the starter kit folder, try this read-only **Agent-assisted** prompt:
 
 ```text
-Please read README.md and examples/python/inspect_csv.py, then explain in five bullet points what the script does. Do not edit any files or run any commands yet.
+Please read README.md and docs/README.md, then summarize in five bullet points what this starter kit covers. Do not edit any files or run any commands yet.
 ```
 
 Confirm the agent responds clearly in plain English without modifying anything.

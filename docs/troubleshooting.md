@@ -18,19 +18,19 @@ Every developer hits setup and path errors. Look up the symptom closest to what 
 
 ## Symptom 2: Commands Fail Because You Are in the Wrong Terminal or Folder
 
-**What you see:** PowerShell rejects a macOS command like `curl ... | sh`, or running `python3 examples/python/inspect_csv.py` says `No such file or directory`.
+**What you see:** PowerShell rejects a macOS command like `curl ... | sh`, or running `python3 my_script.py` says `No such file or directory`.
 
-**Likely cause:** You copied a command meant for the other operating system, or your terminal is open in your home folder instead of the `vibe-coding-starter-kit` folder.
+**Likely cause:** You copied a command meant for the other operating system, or your terminal is open in your home folder instead of your project folder.
 
 **Fixes:**
 1. Check which folder your terminal is currently in:
    - **macOS:** `pwd`
    - **Windows PowerShell:** `Get-Location`
-2. Move into the repository root folder:
+2. Move into your project root folder:
    ```bash
-   cd /path/to/vibe-coding-starter-kit
+   cd /path/to/your-project
    ```
-3. Confirm you can see `README.md` and `examples/` by running `ls`.
+3. Confirm you can see `README.md` and your project files by running `ls`.
 
 ## Symptom 3: Wrong Python Version or VS Code Interpreter
 
@@ -81,7 +81,7 @@ Every developer hits setup and path errors. Look up the symptom closest to what 
 
 ## Practical Example: Sharing a Clean Bug Report with Your Agent
 
-When a problem still puzzles you, copy the exact command and full error message into `prompts/debug-a-problem.md` (with any secrets removed) and ask your agent to explain the cause before changing any files.
+When a problem still puzzles you, paste the exact command you ran and the full error message (with any secrets removed) into your coding agent, using the debugging prompt pattern in [Agentic Development Skills](agentic-development-skills.md), and ask it to explain the cause before changing any files.
 
 ## Next Step
 

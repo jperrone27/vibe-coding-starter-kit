@@ -51,10 +51,10 @@ Treat AI-generated code like a fast first draft from a helpful assistant:
 
 ## Practical Example: Chat App vs. Coding Agent
 
-Imagine you want to add a `--version` option to `examples/python/inspect_csv.py`:
+Imagine you want to add a `--version` option to a small Python script (`inspect_csv.py`) in your project:
 
 - **In a chat product:** You open your browser, copy `inspect_csv.py`, paste it into chat, ask for the edit, copy the reply back into VS Code, save the file, and run tests yourself.
-- **In a coding agent (such as Claude Code):** Inside VS Code, you ask the agent to update `examples/python/inspect_csv.py` and `tests/test_inspect_csv.py`. The agent reads both files, proposes a small edit for you to review, and asks permission to run the test suite so you can see the passing output immediately.
+- **In a coding agent (such as Claude Code):** Inside VS Code, you ask the agent to update `inspect_csv.py` and its unit tests. The agent reads both files, proposes a small edit for you to review, and asks permission to run the test suite so you can see the passing output immediately.
 
 ## Next Step
 

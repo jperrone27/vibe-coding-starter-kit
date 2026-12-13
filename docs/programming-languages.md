@@ -16,7 +16,7 @@ Python is the best starting point for most beginners in this starter kit. Its co
 **What it is:** The programming language built into every web browser, which also runs on your computer via Node.js.  
 **Familiar examples:** Interactive buttons on websites, calculators in a browser, browser extensions, and web applications.
 
-Whenever something moves, filters, or updates on a webpage without reloading the whole page, JavaScript is usually doing the work. Using **Node.js**, JavaScript can also run command-line scripts on your computer—just like `examples/javascript/hello.js` in this starter kit.
+Whenever something moves, filters, or updates on a webpage without reloading the whole page, JavaScript is usually doing the work. Using **Node.js**, JavaScript can also run command-line scripts and web tooling directly on your computer.
 
 ## TypeScript
 

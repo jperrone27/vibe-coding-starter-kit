@@ -35,14 +35,14 @@ A **virtual environment** is a private, project-specific folder (usually named `
 
 ## Practical Example: How All Seven Tools Work Together
 
-Follow the life of one small change to this starter kit's Python CSV inspector (`examples/python/inspect_csv.py`):
+Follow the life of one small change to a simple Python CSV-inspection project (`my-csv-tool/`):
 
-1. **GitHub → Git:** You clone (copy) the repository from GitHub onto your computer with Git so you have a local project folder.
-2. **Code Editor (VS Code):** You open the `vibe-coding-starter-kit` folder in VS Code to browse `examples/python/inspect_csv.py` and `tests/test_inspect_csv.py`.
-3. **Terminal + Interpreter:** In VS Code's built-in terminal, you run `python3 examples/python/inspect_csv.py --help` (or `python` on Windows). Python's interpreter reads the script and prints the usage instructions.
-4. **Package Manager + Virtual Environment:** This starter kit's examples use Python's standard library, so no packages are needed yet. If you later expand the project to read `.xlsx` spreadsheets, you use `uv` to create a `.venv` virtual environment and install that package only for this project.
+1. **GitHub → Git:** You clone (copy) your project repository from GitHub onto your computer with Git—or initialize a new local folder with `git init`.
+2. **Code Editor (VS Code):** You open the `my-csv-tool` folder in VS Code to browse `inspect_csv.py` and its tests.
+3. **Terminal + Interpreter:** In VS Code's built-in terminal, you run `python3 inspect_csv.py --help` (or `python` on Windows). Python's interpreter reads the script and prints the usage instructions.
+4. **Package Manager + Virtual Environment:** A small starter script can use Python's standard library with no extra packages. When you later expand the project to read `.xlsx` spreadsheets, you use `uv` to create a `.venv` virtual environment and install that package only for this project.
 5. **AI Coding Agent + Editor:** Inside VS Code, you ask your agent to make one small improvement and review the highlighted diff before accepting it.
-6. **Terminal + Tests:** You run `python3 -m unittest discover -s tests` in the terminal to verify the updated script passes every check.
+6. **Terminal + Tests:** You run `python3 -m unittest` in the terminal to verify the updated script passes every check.
 7. **Git → GitHub:** Once verified, you commit the working change with Git and optionally push it to your GitHub backup.
 
 Every tool handles one small responsibility so you stay organized and in control.

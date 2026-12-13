@@ -8,7 +8,7 @@ On macOS, commands run in the **Terminal** app (`Command + Space`, type `Termina
 
 ## 1. uv and Python (Required)
 
-**What they do:** **Python** runs `.py` scripts like this starter kit's CSV inspector. **`uv`** (by Astral) manages Python versions, packages, and **virtual environments**—isolated project folders (`.venv`) so one project's packages never break another's.  
+**What they do:** **Python** runs `.py` scripts for automation, data cleanup, and small apps. **`uv`** (by Astral) manages Python versions, packages, and **virtual environments**—isolated project folders (`.venv`) so one project's packages never break another's.  
 **Why you need them:** Installing `uv` first lets your agent manage Python cleanly with one workflow (use `uv` as your main workflow, or `python3 -m pip` inside an active virtual environment as an alternative—never mix both in the same environment).
 
 1. **Agent-assisted (Terminal):** Install `uv` using the [official uv installation guide](https://docs.astral.sh/uv/getting-started/installation/):
@@ -65,7 +65,7 @@ On macOS, commands run in the **Terminal** app (`Command + Space`, type `Termina
 
 ## 4. Node.js (`node` / `nvm`) and Containers (Optional)
 
-**What they do:** **Node.js** runs JavaScript outside a browser (`examples/javascript/hello.js` and web apps). It is **not** required for Python scripts or native coding-agent installers. **Podman** or **Docker** runs containers when you reach advanced projects (see [Docker Basics](advanced/docker.md)).
+**What they do:** **Node.js** runs JavaScript outside a browser (for web apps, static site generators, and JavaScript CLIs). It is **not** required for Python scripts or native coding-agent installers. **Podman** or **Docker** runs containers when you reach advanced projects (see [Docker Basics](advanced/docker.md)).
 
 1. **Manual (simplest) or Agent-assisted:** Install the **LTS** (Long-Term Support) `.pkg` from the [official Node.js download page](https://nodejs.org/en/download), or ask your agent to install Node LTS via `nvm` if you need multiple Node versions.
 2. **Terminal:** Confirm in a fresh Terminal:

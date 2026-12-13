@@ -1,6 +1,6 @@
 # Datasets Folder
 
-This folder is reserved for small, non-sensitive datasets that you add manually to test scripts such as `examples/python/inspect_csv.py`.
+This folder is reserved for small, non-sensitive datasets that you add manually to practice building scripts or small data apps with your coding agent.
 
 ## Where to Put Files
 
@@ -10,12 +10,12 @@ Avoid spaces in filenames so terminal commands stay simple (use `monthly-expense
 
 ## How to Reference a Dataset from a Script
 
-Run scripts from the repository root folder and pass the relative path to your file:
+Run your script from the project root folder and pass the relative path to your file (for example, with a script named `inspect_csv.py`):
 
-- **macOS:** `python3 examples/python/inspect_csv.py datasets/your-file.csv`
-- **Windows PowerShell:** `python examples/python/inspect_csv.py datasets/your-file.csv`
+- **macOS:** `python3 inspect_csv.py datasets/your-file.csv`
+- **Windows PowerShell:** `python inspect_csv.py datasets/your-file.csv`
 
-*(You can run `python3 examples/python/inspect_csv.py --help` before adding any dataset to verify the script works.)*
+*(Ask your agent to include a `--help` flag in any command-line script it writes so you can test the script before adding a dataset.)*
 
 ## Good Starter Formats
 

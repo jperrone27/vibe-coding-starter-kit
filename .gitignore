@@ -1,0 +1,28 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Editor and temporary files
+*.swp
+*.swo
+.vscode/*.log
+
+# Note: Do not ignore the entire datasets/ folder.
+# Suitable, non-sensitive starter datasets should be easy to commit intentionally.

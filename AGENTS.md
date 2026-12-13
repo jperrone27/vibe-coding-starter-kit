@@ -22,5 +22,5 @@ Follow these rules whenever you assist with this repository.
 
 ## Verification
 
-- **Run appropriate checks:** After editing code, run the relevant script and automated tests (for example, `python3 -m unittest discover -s tests`) and report the exact result.
+- **Run appropriate checks:** After editing code, run the relevant script and any automated tests in the project (for example, `python3 -m unittest` when tests exist) and report the exact result.
 - **Keep docs accurate:** When changing file paths or command examples, verify that links and commands in `docs/` and `README.md` still match.

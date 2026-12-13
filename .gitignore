@@ -23,6 +23,7 @@ Thumbs.db
 *.swp
 *.swo
 .vscode/*.log
+tmp/
 
 # Note: Do not ignore the entire datasets/ folder.
 # Suitable, non-sensitive starter datasets should be easy to commit intentionally.

@@ -6,9 +6,29 @@ This is a starter kit designed to help my semi-technical friends and family get 
 - **I know no one reads anything anymore, but I strongly suggest you read this up until the "Agent Tasks" section below.**
 - The workflow is designed to be mostly agent driven and assumes you have some basic knowledge of what an LLM and an agent are (if not, read [Generative AI Models and Products](docs/genai-models-and-products.md) first). 
 - Naturally, it is highly recommended that you ask your preferred AI agent to explain any steps that are unfamiliar or unclear.
-- AI agent "harnesses" (Claude Code or similar) provide guardrails to prevent agents from running certain scripts and accessing certain folders. **IF YOU HAVE ANY SENSITIVE DOCS ON YOUR PC, DO NOT INITIALIZE THE AGENT IN THAT FOLDER AND BE MINDFUL OF WHEN YOU CLICK "ALLOW ACCESS" TO SENSITIVE FOLDERS** 
-  - If you're unsure about how to keep sensitive docs safe, ask your agent... 
-- If you have questions that you do not wish to share with an AI agent, or you just want to talk to a human instea, feel free to ask me. 
+- AI agent "harnesses" (Claude Code or similar) provide guardrails to prevent agents from running certain scripts and accessing certain folders. **IF YOU HAVE ANY SENSITIVE DOCS ON YOUR PC, DO NOT INITIALIZE THE AGENT IN THAT FOLDER AND BE MINDFUL OF WHEN YOU CLICK "ALLOW ACCESS" TO SENSITIVE FOLDERS.**
+- If you have questions that you do not wish to share with an AI agent, or you just want to talk to a human instead, feel free to ask me.
+
+## Getting Started
+
+Complete the **User Tasks** below, then ask your agent to complete the **Agent Tasks** and walk you through what it did and what else you need to do manually.
+
+### Example Projects
+
+For either starter project below: create a new folder under `software_dev/`, open your coding agent inside it, paste the prompt, and preview the result on `localhost`:
+
+1. **Resume Website:** Drop your resume in `software_dev/my-resume-website/` and use [example-prompts/resume-website.md](example-prompts/resume-website.md) (you can host it publicly for free on GitHub Pages or Cloudflare Pages later).
+2. **Car Data Plotter:** Use [example-prompts/car-data-plotter.md](example-prompts/car-data-plotter.md) in `software_dev/car-data-plotter/` and upload the 2001 Mazda Miata datalog from [`datasets/DataLog-Aug_19_2025_8-55-06-PM.csv`](datasets/DataLog-Aug_19_2025_8-55-06-PM.csv).
+
+## Basic Rules & Patterns
+
+Read these to avoid getting laughed at:
+
+- `.py` are Python files, `.md` are Markdown (human-readable notes), `.js` are JavaScript files, `.ts` are TypeScript files.
+- Folder names generally use hyphens or underscores between words. AVOID spaces in file and folder names.
+- I like to create a `software_dev` folder in my home folder, with one subfolder per project (which you may or may not publish as a GitHub repository).
+  - DO NOT develop code in a folder that is backed up by a service like Dropbox, iCloud, OneDrive, etc. Git and GitHub handle version history and cloud storage of code files.
+- **Credentials, `.env`, and `.gitignore`:** Never hardcode passwords, API keys, or tokens in code or commit them to Git. Put secrets in a `.env` file and list `.env` in `.gitignore` so Git never tracks or uploads it (note: `.gitignore` only prevents *future* commits—see [Privacy and Security](docs/privacy-and-security.md)).
 
 ## User Tasks
 
@@ -28,7 +48,7 @@ Only do the steps below yourself—everything else can be handed off to your cod
 
 ## Agent Tasks
 
-Designed to be completed mostly or entirely by your coding agent (Claude Code, Codex, Antigravity, etc.)—review commands before approving them, and point your agent at the guides below as needed:
+Designed to be completed mostly or entirely by your coding agent—review commands before approving them, and point your agent at the guides below as needed:
 
 - Install and verify key packages (reference guides: [macOS Setup](docs/setup-macos.md) | [Windows Setup](docs/setup-windows.md))
   - `uv` — dependency manager
@@ -38,12 +58,13 @@ Designed to be completed mostly or entirely by your coding agent (Claude Code, C
   - `gh` — GitHub CLI
   - `podman` — containerization tool (`docker` or other alternatives acceptable; see [Docker Basics](docs/advanced/docker.md))
   - `nvm` — node version manager (automatically installs `node` and `npm`, web development tools)
-- Run and extend the starter examples using the [First Project Walkthrough](docs/first-project.md) and reusable [Prompt Templates](prompts/plan-a-project.md)
-- Diagnose setup or runtime errors with [Troubleshooting](docs/troubleshooting.md)
+- Create a global `AGENTS.md` (or your tool's global instructions file, such as `~/.claude/CLAUDE.md` or `~/.codex/AGENTS.md`) containing baseline rules—such as never committing secrets, always using `.env` + `.gitignore`, keeping changes small, and verifying edits—using this repo's [`AGENTS.md`](AGENTS.md) as a starting template
+- Walk through your first custom project with the [First Project Walkthrough](docs/first-project.md) and diagnose errors with [Troubleshooting](docs/troubleshooting.md)
 
 ## Docs, Datasets & Skills
 
 - **Full documentation:** Browse all guides in the [Documentation Index](docs/README.md) (including [Privacy and Security](docs/privacy-and-security.md) and [Agentic Development Skills](docs/agentic-development-skills.md)).
 - **Already comfortable coding?** Jump to the [Intermediate Learning Path](docs/intermediate.md).
-- **Datasets (`datasets/`):** Drop small, non-sensitive starter CSV or JSON files in [`datasets/`](datasets/README.md) to try the examples.
+- **Datasets (`datasets/`):** Drop small, non-sensitive starter CSV or JSON files in [`datasets/`](datasets/README.md) to practice with data projects.
 - **Reusable skills:** https://github.com/mattpocock/skills
+  - You can have your agents install these for you. 
